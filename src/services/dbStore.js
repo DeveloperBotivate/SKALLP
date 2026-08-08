@@ -1,17 +1,17 @@
 import { dummyData } from './dummyData';
 
 export const getDb = () => {
-  const data = localStorage.getItem('skallp_db');
+  const data = localStorage.getItem('skallp_db_v2');
   if (data) return JSON.parse(data);
   return dummyData;
 };
 
 export const saveDb = (data) => {
-  localStorage.setItem('skallp_db', JSON.stringify(data));
+  localStorage.setItem('skallp_db_v2', JSON.stringify(data));
 };
 
 export const initDb = (initialData) => {
-  if (!localStorage.getItem('skallp_db')) {
+  if (!localStorage.getItem('skallp_db_v2')) {
     saveDb(initialData);
   }
 };

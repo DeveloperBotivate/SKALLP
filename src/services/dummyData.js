@@ -8,9 +8,10 @@ export const dummyData = {
     { id: 2, code: "PRJ-02", name: "Solar Power Setup", branch_id: 1, created_at: "2026-01-10T10:00:00.000Z" }
   ],
   users: [
-    { id: 1, name: "Rajesh Sharma (PO)", email: "po@skallp.in", password_hash: "hash", role: "purchase_officer", branch_id: 2, project_id: 1, is_active: true },
-    { id: 4, name: "Pooja Agrawal (HO)", email: "ho@skallp.in", password_hash: "hash", role: "ho_verifier", branch_id: 1, project_id: null, is_active: true },
-    { id: 5, name: "Sanjay Singhal (CA)", email: "ca@skallp.in", password_hash: "hash", role: "ca", branch_id: 1, project_id: null, is_active: true },
+    { id: 1, name: "Rajesh Sharma (PO)", email: "purchase.raigarh@skallp.in", password_hash: "hash", role: "purchase_officer", branch_id: 2, project_id: 1, is_active: true },
+    { id: 2, name: "Vikram Sen (PO Kanker)", email: "purchase.kanker@skallp.in", password_hash: "hash", role: "purchase_officer", branch_id: 2, project_id: 1, is_active: true },
+    { id: 4, name: "Pooja Agrawal (HO)", email: "verifier.raipur@skallp.in", password_hash: "hash", role: "ho_verifier", branch_id: 1, project_id: null, is_active: true },
+    { id: 5, name: "Sanjay Singhal (CA)", email: "ca.raipur@skallp.in", password_hash: "hash", role: "ca", branch_id: 1, project_id: null, is_active: true },
     { id: 6, name: "System Admin", email: "admin@skallp.in", password_hash: "hash", role: "admin", branch_id: 1, project_id: null, is_active: true }
   ],
   vendors: [
